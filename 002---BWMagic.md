@@ -31,6 +31,9 @@ Flippe den Vector R_V um 180°, multipliziere mit dem Threshold (Mindestabstand 
 
 Wir erhalten zwei weitere Punkte der Hülle.
 
+Nebenbei: Für das rotieren eines Vectors nutzen wir folgenden Algorithmus:
+https://stackoverflow.com/a/28112459
+
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_006.png) 
 
 Für alle weitern Punkte der Ausgangslinie, aber nicht für den letzten Punkt, führe folgende Schritte aus:
@@ -49,6 +52,9 @@ Für alle weitern Punkte der Ausgangslinie, aber nicht für den letzten Punkt, f
 - Halbiere den Winkel ⍺ und drehe den Richtungsvektor R_V um (⍺/2 + 90°) rechts. Multipliziere mal Threshold. Addiere den neuen Vector auf den aktuellen Punkt.
 
 Wir erhalten zwei weitere Punkte der Hülle.
+
+Nebenbei: Für das Finden des Winkels zwischen zwei Linien nutzen wir folgenden Algorithums:
+https://stackoverflow.com/a/42159152
 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_009.png) 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_010.png) 
@@ -73,4 +79,20 @@ Wir erhalten die letzten zwei Punkte der Hülle.
 Zum Schluss verbinden wir die äußeren Punkte in der korrktet Anordnung zu einem Polygon.
 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_014.png) 
+
+### Prüfung mit der Fläche
+ 
+Nun können wir eine gemalte Linie kontrollieren. 
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_014.png)  
+
+Wir nutzten dafür folgenden Algorithms:
+https://wrf.ecse.rpi.edu/Research/Short_Notes/pnpoly.html
+
+Dieser wurde hier in JS konvertiert:
+https://stackoverflow.com/a/29915728
+
+### Problem 1
+
+
 
