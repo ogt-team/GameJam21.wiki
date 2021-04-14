@@ -84,7 +84,7 @@ Zum Schluss verbinden wir die äußeren Punkte in der korrktet Anordnung zu eine
  
 Nun können wir eine gemalte Linie kontrollieren. 
 
-![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_014.png)  
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_015.png)  
 
 Wir nutzten dafür folgenden Algorithms:
 https://wrf.ecse.rpi.edu/Research/Short_Notes/pnpoly.html
@@ -94,5 +94,13 @@ https://stackoverflow.com/a/29915728
 
 ### Problem 1
 
+Nutzer brauchen nur eine kleine Linie in der Fläche zeichnen damit die Geste erkannt wird.
 
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_016.png) 
 
+#### Lösung Problem 1
+
+Wir legen auf jeden Punkt der Ausgangslinie einen Kreis. Die gemalte Linie muss in jedem Kreis ein Punkt haben damit die Geste erkannt wird.
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_017.png) 
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_018.png) 
