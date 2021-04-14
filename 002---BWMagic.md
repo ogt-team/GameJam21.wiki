@@ -104,3 +104,21 @@ Wir legen auf jeden Punkt der Ausgangslinie einen Kreis. Die gemalte Linie muss 
 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_017.png) 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_018.png) 
+
+### Problem 2
+
+Wenn der Winkel zwischen zwei Linien zu klein ist, wird das Malen in der Fläche schwierig.
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_019.png) 
+
+### Problem 3
+
+Die Geste kann Linien haben, die sich überschneiden. Der "Ist in Polygon" Algorithmus unterstütz dies nicht.
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_020.png) 
+
+### Problem 4
+
+Komplexe Linien und damit komplexe Polygone als Hülle werden vom "Ist in Polygon" Algorithmus nicht unterstützt.
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_021.png)
