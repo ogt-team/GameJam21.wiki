@@ -29,12 +29,26 @@ Flippe den Vector R_V um 180°, multipliziere mit dem Threshold (Mindestabstand 
 Drehe den Richtungsvektor R_V um -90° nach Links und addiere den Vektor auf den ersten Punkt der Ausgangslinie. 
 Drehe den Richtungsvektor R_V um 90° nach Rechts und addiere den Vektor auf den ersten Punkt der Ausgangslinie.
 
-Wir erhalten zwei weiter Punkte der Hülle.
+Wir erhalten zwei weitere Punkte der Hülle.
 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_006.png) 
 
 Für alle weitern Punkte der Ausgangslinie aber nicht dem letzten Punkt führe folgende Schritte aus:
 
+- Finde den Richtungsvektor R_V zum nächsten Punkt und normaliziere diesen.
 
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_007.png) 
 
+- Erstelle aus den vorherigen Punkt und dem aktuellen Punkt eine Linie L1
+- Erstelle aus dem nächsten Punkt und dem aktuellen Punkt eine Linie L2
+- Finde den inneren Winkel ⍺ der beiden Linien
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_008.png) 
+
+- Halbiere den Winkel ⍺ und drehe den Richtungsvektor R_V um ⍺/2 links. Addiere den neuen Vector auf den aktuellen Punkt.
+- Halbiere den Winkel ⍺ und drehe den Richtungsvektor R_V um ⍺/2 rechts. Addiere den neuen Vector auf den aktuellen Punkt.
+
+Wir erhalten zwei weitere Punkte der Hülle.
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_009.png) 
 
