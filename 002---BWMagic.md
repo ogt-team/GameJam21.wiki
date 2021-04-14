@@ -157,4 +157,6 @@ Gehe jeden Punkt außer den ersten und letzten Punkt durch.
 
 - Erstelle eine Linie L1 zum vorherigen Punkt und L2 zum nächsten Punkt. Berechne den Innenwinkel von L1 und L2
 - Berechne den Abstand zum vorherigen Punkt
-- Wenn der Abstand und Winkel unter ein Threshold liegt, dann entferne den aktuellen Punkt
+- Wenn der Abstand unter ein Threshold und Winkel über ein Threshold liegt, dann entferne den aktuellen Punkt
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_025.png)
