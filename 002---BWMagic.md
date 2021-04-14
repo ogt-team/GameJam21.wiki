@@ -122,3 +122,16 @@ Die Geste kann Linien haben, die sich überschneiden. Der "Ist in Polygon" Algor
 Komplexe Linien und damit komplexe Polygone als Hülle werden vom "Ist in Polygon" Algorithmus nicht unterstützt.
 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_021.png)
+
+## Idee 2:
+
+Ist eine Abwandlung von Idee 1. Anstelle eines Polygons als Hülle, erstellen wir für jede Linie des Ausgangspfad ein Rechteck. 
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_022.png)
+
+Nun müssen alle Punkte der gemalten Geste sich mindestens in einem Rechteck befinden. Des Weiteren integrieren wir die Kreis-Routine für alle Ausgangspunkte, damit wir den vollständigen Pfad abdecken. Dank der Rechtecke kommt es an den Punkte zu Überlappungen und wir haben genug Platz bei steilen Winkel. Somit ist Problem 2 gelöst. Problem 3 und 4 treten auch nicht mehr auf, da wir nur simple Rechtecke testen und wir jeweils nur ein Rechteck benötigen damit ein Punkt als "Zum Pfad gehörend" klassifiziert können. 
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_023.png)
+
+### Wie erstellen wir diese Rechtecke?
+
