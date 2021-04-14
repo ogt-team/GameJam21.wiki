@@ -45,10 +45,32 @@ Für alle weitern Punkte der Ausgangslinie aber nicht dem letzten Punkt führe f
 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_008.png) 
 
-- Halbiere den Winkel ⍺ und drehe den Richtungsvektor R_V um ⍺/2 links. Addiere den neuen Vector auf den aktuellen Punkt.
-- Halbiere den Winkel ⍺ und drehe den Richtungsvektor R_V um ⍺/2 rechts. Addiere den neuen Vector auf den aktuellen Punkt.
+- Halbiere den Winkel ⍺ und drehe den Richtungsvektor R_V um (⍺/2 - 90°) links. Multipliziere mal Threshold. Addiere den neuen Vector auf den aktuellen Punkt.
+- Halbiere den Winkel ⍺ und drehe den Richtungsvektor R_V um (⍺/2 + 90°) rechts. Multipliziere mal Threshold. Addiere den neuen Vector auf den aktuellen Punkt.
 
 Wir erhalten zwei weitere Punkte der Hülle.
 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_009.png) 
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_010.png) 
+
+Für den letzten Punkt müssen folgende Schritte gemacht werden:
+
+- Wir berechnen den Richtungsvektor R_V zum vorherigen Punkt und normaliziere diesen.
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_011.png) 
+
+- Wir drehen den Vektor R_V um 180°, multiplizieren mit dem Threshold und addieren dies auf den letzten Punkt.
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_012.png) 
+
+- Drehe den Richtungsvektor R_V um -90° nach Links und addiere den Vektor auf den letzten Punkt der Ausgangslinie. 
+- Drehe den Richtungsvektor R_V um 90° nach Rechts und addiere den Vektor auf den letzten Punkt der Ausgangslinie.
+
+Wir erhalten die letzten zwei Punkte der Hülle.
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_013.png) 
+
+Zum Schluss verbinden wir die äußeren Punkte in der richtigen Anordnung zu einem Polygon.
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_014.png) 
 
