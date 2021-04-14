@@ -135,3 +135,12 @@ Nun müssen alle Punkte der gemalten Geste sich mindestens in einem Rechteck bef
 
 ### Wie erstellen wir diese Rechtecke?
 
+Für jeden Punkt des Ausgangspfad außer den Letzen:
+
+- Berechne Richtungsvektor zum nächsten Punkt
+- Drehe Vektor 135° und 225° nach Links und addiere die zwei Vektoren auf den aktuellen Punkt
+- Drehe den Vektor 45° und 315° nach Links und addiere die zwei Vektoren auf den nächsten Punkt
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_024.png)
+
+Wir erhalten vier Punkte des Rechtecks das wir abspeichern und zum nächsten Punkt übergehen können.
