@@ -144,3 +144,17 @@ Für jeden Punkt des Ausgangspfad außer den Letzen:
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_024.png)
 
 Wir erhalten vier Punkte des Rechtecks das wir abspeichern und zum nächsten Punkt übergehen können.
+
+## Optimierung 1
+
+Die Polygone der Gesten können schon vorberechnet und abgespeichert werden oder beim Start der Anwendung.  
+
+## Optimierung 2
+
+Die gezeichnete Linie des Nutzers kann On-The-Fly simplifiziert werden:
+
+Gehe jeden Punkt außer den ersten und letzten Punkt durch.
+
+- Erstelle eine Linie L1 zum vorherigen Punkt und L2 zum nächsten Punkt. Berechne den Innenwinkel von L1 und L2
+- Berechne den Abstand zum vorherigen Punkt
+- Wenn der Abstand und Winkel unter ein Threshold liegt, dann entferne den aktuellen Punkt
