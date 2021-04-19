@@ -179,6 +179,6 @@ Dafür müssen wir die Gesten normalisieren und vergleich. Was müssen wir dabei
  - Dividiere den maximalen Wert, welche gleichzeitig die Breite des Pfades ist durch 1 (die später gewünschte Länge) und du erhälst den Skalierungswert
  - Multipliziere jede X/Y-Koordinate des Pfades, um den normalisierten Pfad zu erhalten
 
-![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_027.png)
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_028.png)
 
 Den normalisierten Pfad können wir nun mit normalisierte Ausgangspfade vergleichen
