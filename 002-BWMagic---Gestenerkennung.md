@@ -170,14 +170,14 @@ Wir möchten die Geste irgendwo auf dem Bildschirm, in verschiedensten Größen 
 Dafür müssen wir die Gesten normalisieren und vergleich. Was müssen wir dabei machen?
 
 - Platziere Pfad zu (0,0) Koordinate
- - Berechne die kleinste X und Y Koordinate, in dem de ganze Pfad durchgegangen wird
- - Die beiden Werte ergeben einen Vector zu oberen linken Ecke des Pfads
- - Ziehe von allen Punkte diesen Vektor ab und verschiebe den Pfad somit zum Ursprung
+  - Berechne die kleinste X und Y Koordinate, in dem de ganze Pfad durchgegangen wird
+  - Die beiden Werte ergeben einen Vector zu oberen linken Ecke des Pfads
+  - Ziehe von allen Punkte diesen Vektor ab und verschiebe den Pfad somit zum Ursprung
 - Skaliere den Pfad zu einer festen Breite
- - Der kleinste X Wert sollte dank des vorherigen Schrittes 0 sein
- - Berechne den maximalen X Wert
- - Dividiere den maximalen Wert, welche gleichzeitig die Breite des Pfades ist durch 1 (die später gewünschte Länge) und du erhälst den Skalierungswert
- - Multipliziere jede X/Y-Koordinate des Pfades, um den normalisierten Pfad zu erhalten
+  - Der kleinste X Wert sollte dank des vorherigen Schrittes 0 sein
+  - Berechne den maximalen X Wert
+  - Dividiere den maximalen Wert, welche gleichzeitig die Breite des Pfades ist durch 1 (die später gewünschte Länge) und du erhälst den Skalierungswert
+  - Multipliziere jede X/Y-Koordinate des Pfades, um den normalisierten Pfad zu erhalten
 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_028.png)
 
