@@ -205,7 +205,7 @@ Betrachten wir nur diese zwei Annahmen kommen wir zum Schluss das die gemalte Li
 
 #### Lösung Problem 5
 
-Wenn wir mit einen geschlossenen Pfad verglichen, müssen wir den Anfangs- und Endpunkt der gemalten Linie wie folgt vergleichen:
+Wenn wir mit einen geschlossenen Pfad vergleichen, müssen wir den Anfangs- und Endpunkt der gemalten Linie wie folgt vergleichen:
 
 1. Habe beide Punkte ein Mindestabstand?
 2. Liegen die selben Rechtecke über ihnen?
