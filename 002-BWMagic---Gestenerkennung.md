@@ -182,3 +182,44 @@ Dafür müssen wir die Gesten normalisieren und vergleich. Was müssen wir dabei
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_028.png)
 
 Den normalisierten Pfad können wir nun mit normalisierte Ausgangspfade vergleichen
+
+## Problem 5
+
+Geschlossene Pfade können unvollständig erkannt werden. Wenn wir folgenden geschlossenen Pfad haben:
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_029.png)
+
+Dann ergeben sich folgende Rechtecke:
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_030.png)
+
+Gucken wir uns nun folgenden Beispielpfad an und kontrollieren die Erfolgsbedingungen.
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_031.png)
+
+1. Aus Idea 2: Ist jeder Punkt des Pfades in mindestens ein Rechteck? ja
+
+2. Aus Problemlösung 1: Hat jeder Punkt des Ausgangspfades ein Punkt des gemalten Pfades in der nähe? ja
+
+Betrachten wir nur diese zwei Annahmen kommen wir zum Schluss das die gemalte Linie valide ist. Der Nutzer hat aber die abschließende Linie nicht gemalt und die Erkennung sollte hierbei fehlschlagen.
+
+#### Lösung Problem 5
+
+Wenn wir mit einen geschlossenen Pfad verglichen, müssen wir den Anfangs- und Endpunkt der gemalten Linie wie folgt vergleichen:
+
+1. Habe beide Punkte ein Mindestabstand?
+2. Liegen die selben Rechtecke über ihnen?
+
+Dann sollten sie in der nähe sein und die gemalte Linie passt zur Geste.
+
+## Problem 6
+
+
+
+## Idee 3
+
+
+
+## Calculate accuracy
+
+
