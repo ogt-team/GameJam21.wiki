@@ -147,7 +147,7 @@ Wir erhalten vier Punkte des Rechtecks das wir abspeichern und zum nächsten Pun
 
 ## Optimierung 1
 
-Die Polygone der Gesten können schon vorberechnet und abgespeichert werden oder beim Start der Anwendung.  
+Die Polygone der Gesten können schon vorberechnet und abgespeichert werden oder sollten beim Start der Anwendung einmalig berechnet werden.  
 
 ## Optimierung 2
 
@@ -214,7 +214,11 @@ Dann sollten sie in der nähe sein und die gemalte Linie passt zur Geste.
 
 ## Problem 6
 
+Die Erstellung des gemalten Pfades hängt von der Erkennung der Maus ab. Um so schneller die Maus gezogen wird, so weniger Punkte werden pro Strecke erkannt. Ein Nutzer kann somit über ein Lücke in Springen und die Geste kann erkannt werden.
+ 
 
+
+## Problem 7
 
 ## Idee 3
 
