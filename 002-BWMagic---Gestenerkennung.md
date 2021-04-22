@@ -228,7 +228,7 @@ Es können falsche Geste erkannt werden, wenn diese Innerhalb liegen.
 
 Es können nur Gesten erkannt werden die Proportional korrekt sind. Nur eine Stauchung ist nicht erlaubt. 
 
-![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_033.png)
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_034.png)
 
 ## Idee 3
 
