@@ -218,17 +218,31 @@ Die Erstellung des gemalten Pfades hängt von der Erkennung der Maus ab. Um so s
  
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_033.png)
 
+#### Lösung Problem 6
+
+Die Reihenfolge der Pfadpunkte muss vom gemalten Pfad die selbe sein, wie die des Ausgangspfades. Mit der Problemlösung 1 erkennen wir ob die Pfadpunkte des gemalten Pfades nahe an die Ausgangspfadpunkte liegen. Es fehlt hierbei die Beachtung der Reihenfolge. 
+
+Die Lösung könnte erweitert werden mit einer Kontrolle die checkt ob eine Linie des gemalten Pfades sich mit der Außenhülle schneidet.
+
 ## Problem 7
 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_032.png)
 
 Es können falsche Geste erkannt werden, wenn diese Innerhalb liegen. 
 
+#### Lösung Problem 7
+
+In der Problemlösung 6 wird die Reihenfolge der Punkte beachtet. Diese Lösung würde das Problem 7 mitlösen. 
+
 ## Problem 8 
 
 Es können nur Gesten erkannt werden die Proportional korrekt sind. Nur eine Stauchung ist nicht erlaubt. 
 
 ![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_034.png)
+
+#### Lösung Problem 8
+
+Dieses Problem zeigt die Grenze der Idea 2 und kann nicht durch Erweiterung gelöst werden. Es wird ein neuer Ansatz benötigt und dieser wird in der Idea 3 beschrieben. 
 
 ## Idee 3
 
