@@ -216,9 +216,13 @@ Dann sollten sie in der nähe sein und die gemalte Linie passt zur Geste.
 
 Die Erstellung des gemalten Pfades hängt von der Erkennung der Maus ab. Um so schneller die Maus gezogen wird, so weniger Punkte werden pro Strecke erkannt. Ein Nutzer kann somit über ein Lücke in Springen und die Geste kann erkannt werden.
  
-
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_033.png)
 
 ## Problem 7
+
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_032.png)
+
+
 
 ## Idee 3
 
