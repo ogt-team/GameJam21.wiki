@@ -246,8 +246,8 @@ Dieses Problem zeigt die Grenze der Idea 2 und kann nicht durch Erweiterung gel�
 
 ## Idee 3
 
+Die Ideen 1 und 2 checken ob der gemalte Pfad in einem Bereich liegt. In Problem 8 sieht man Limit dieses Verfahren. Eine eventuelle Stauchung, Dehnung oder leichte Rotierung ist nicht erlaubt. Es wird eine universellere Lösung benötigt. Eine Geste ist eine folge von Strecken, die eine bestimmte länge und Richtung haben. 
 
+![Shape around the path](https://github.com/ogt-team/GameJam21/blob/main/002_BWMagic/wiki/bw_magic_035.png)
 
 ## Calculate accuracy
-
-
